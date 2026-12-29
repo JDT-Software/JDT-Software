@@ -1,13 +1,15 @@
-# Jacques du Toit
-Backend developer · C# / .NET · Cape Town
+# About Me:
+Backend developer in Cape Town, working in C# and .NET.<br><br>At work I build integrations between e-commerce, ERP and supply chain planning systems, using ASP.NET Core, EF Core, PostgreSQL, Redis and Hangfire. I work in Clean Architecture codebases with CQRS (MediatR), event pipelines and ErrorOr, with a focus on safe retries, reconciliation and unit testing.<br><br>On my own I built Tuiswys (tuiswys.com) for a private client: an online shop, admin panel and .NET 10 API with 1,300+ tests. I self-host it on a Contabo VPS with Docker, Caddy and Cloudflare, store files in Contabo Object Storage and deploy with GitHub Actions.
 
-I build software.
 
-**Tuiswys, my solo build**
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jacques-du-toit-848b3a288) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:devwithjacques@gmail.com) 
 
-![Tests](https://img.shields.io/badge/tests-1%2C300%2B-2ea44f)
-![Apps](https://img.shields.io/badge/apps-shop_%7C_admin_%7C_API-blue)
-![.NET](https://img.shields.io/badge/.NET-10-512BD4)
-[![Live](https://img.shields.io/badge/live-tuiswys.com-orange)](https://tuiswys.com)
+# 💻 Tech Stack:
+![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Testing-Library](https://img.shields.io/badge/-TestingLibrary-%23E33332?style=for-the-badge&logo=testing-library&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=JDT-Software&theme=dark&hide_border=true&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=JDT-Software&theme=dark&hide_border=true)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=JDT-Software&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
 
-📫 devwithjacques@gmail.com
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
