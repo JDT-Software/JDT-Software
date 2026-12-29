@@ -1,9 +1,13 @@
-# Hi, I'm Jacques
+# Jacques du Toit
+Backend developer · C# / .NET · Cape Town
 
-I'm a backend developer working in C# and .NET. I like taking a problem I see in real life and building something that eases it. To me, everything is data: work out what to measure and how, make the numbers work for you, and the solution is often right in front of you.
+I build software.
 
-## What I like to build
+**Tuiswys, my solo build**
 
-## Stack
+![Tests](https://img.shields.io/badge/tests-1%2C300%2B-2ea44f)
+![Apps](https://img.shields.io/badge/apps-shop_%7C_admin_%7C_API-blue)
+![.NET](https://img.shields.io/badge/.NET-10-512BD4)
+[![Live](https://img.shields.io/badge/live-tuiswys.com-orange)](https://tuiswys.com)
 
-## Contact
+📫 devwithjacques@gmail.com
