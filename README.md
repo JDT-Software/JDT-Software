@@ -2,7 +2,7 @@
 Backend developer in Cape Town, working in C# and .NET.<br><br>At work I build integrations between e-commerce, ERP and supply chain planning systems, using ASP.NET Core, EF Core, PostgreSQL, Redis and Hangfire. I work in Clean Architecture codebases with CQRS (MediatR), event pipelines and ErrorOr, with a focus on safe retries, reconciliation and unit testing.<br><br>On my own I built Tuiswys (tuiswys.com) for a private client: an online shop, admin panel and .NET 10 API with 1,300+ tests. I self-host it on a Contabo VPS with Docker, Caddy and Cloudflare, store files in Contabo Object Storage and deploy with GitHub Actions.
 
 
-## 🌐 Socials:
+## Links:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jacques-du-toit-848b3a288) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:devwithjacques@gmail.com) 
 
 # 💻 Tech Stack:
